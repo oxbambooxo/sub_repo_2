@@ -1,0 +1,1 @@
+测试引用：问候语见 sub_repo_1/src/greeting.txt，这里不复制原文。
